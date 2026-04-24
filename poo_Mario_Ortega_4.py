@@ -18,8 +18,10 @@ class calculadora:
     def divi(self):
         divicion = self.val1 / self.val2
         return divicion
+    def muestro(self):
+        print("la suma es: ", self.suma())
+        print("la resta es: ", self.resta())
+        print("la multiplicacion es: ", self.multi())
+        print("la divicion es: ", self.divi())
 cal = calculadora()
-cal.suma()
-cal.resta()
-cal.multi()
-cal.divi()
+cal.muestro()
