@@ -1,0 +1,9 @@
+realizar una clase que administre una agenda. 
+se debe almacenar para cada contacto el nombre , telefono y el email.
+ademas debera mostrar un menu con las siguientes opciones
+
+añadir contacto
+lista de contactos
+buscar contacto
+editar contactos
+cerrar agenda
